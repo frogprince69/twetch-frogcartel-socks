@@ -1,0 +1,46 @@
+[
+ {
+  "key": "u1_sunset",
+  "name": "SUNSET FADE",
+  "tier": "ULTRA RARE I",
+  "pairs": 10,
+  "glb": "u1_sunset.glb",
+  "sock": "#141416",
+  "frog": "#f72585",
+  "design": 1,
+  "numbers": "ULTRA RARE I"
+ },
+ {
+  "key": "u2_rainbow",
+  "name": "RAINBOW",
+  "tier": "ULTRA RARE II",
+  "pairs": 5,
+  "glb": "u2_rainbow.glb",
+  "sock": "#141416",
+  "frog": "#ff3b8d",
+  "design": 2,
+  "numbers": "ULTRA RARE II"
+ },
+ {
+  "key": "u3_holo",
+  "name": "HOLO",
+  "tier": "ULTRA RARE III",
+  "pairs": 3,
+  "glb": "u3_holo.glb",
+  "sock": "#141416",
+  "frog": "#7b4dff",
+  "design": 3,
+  "numbers": "ULTRA RARE III"
+ },
+ {
+  "key": "u4_gold",
+  "name": "GOLDEN FROG",
+  "tier": "1 OF 1",
+  "pairs": 1,
+  "glb": "u4_gold.glb",
+  "sock": "#141416",
+  "frog": "#e8b84a",
+  "design": 4,
+  "numbers": "1 OF 1"
+ }
+]
